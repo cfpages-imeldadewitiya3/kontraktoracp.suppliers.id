@@ -1,0 +1,430 @@
+{
+  "site": "https://kontraktoracp.suppliers.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/gallery/",
+      "score": 82
+    },
+    {
+      "url": "/jangkauan/",
+      "score": 87
+    },
+    {
+      "url": "/kontak/",
+      "score": 85
+    },
+    {
+      "url": "/pasang-acp-ambon/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-balikpapan/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-banda-aceh/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-bandar-lampung/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-bandung/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-banjar/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-banjarbaru/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-banjarmasin/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-batam/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-batang/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-batu/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-bau-bau/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-bekasi/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-bengkulu/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-bima/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-binjai/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-bitung/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-blitar/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-blora/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-bogor/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-bojonegoro/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-bontang/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-boyolali/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-brebes/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-bukit-tinggi/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-cilacap/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-cilegon/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-cimahi/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-cirebon/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-denpasar/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-depok/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-dumai/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-gorontalo/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-gresik/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-jakarta-barat/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-jakarta-pusat/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-jakarta-selatan/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-jakarta-timur/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-jakarta-utara/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-jambi/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-jayapura/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-jepara/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-kediri/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-kepulauan-seribu/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-kudus/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-kupang/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-lamongan/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-langsa/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-lhokseumawe/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-lubuklinggau/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-lumajang/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-madiun/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-magelang/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-magetan/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-makassar/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-malang/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-manado/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-mataram/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-medan/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-metro/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-mojokerto/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-nganjuk/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-ngawi/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-pacitan/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-padang-sidempuan/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-padang/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-palangkaraya/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-palembang/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-palopo/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-palu/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-pangkalpinang/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-parepare/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-pasuruan/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-pati/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-pekalongan/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-pekanbaru/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-pematangsiantar/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-pontianak/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-prabumulih/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-probolinggo/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-salatiga/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-samarinda/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-semarang/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-serang/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-sidoarjo/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-singkawang/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-solo/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-sorong/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-sukabumi/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-surabaya/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-surakarta/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-tangerang-selatan/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-tangerang/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-tanjungbalai/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-tanjungpinang/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-tarakan/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-tasikmalaya/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-tebingtinggi/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-tegal/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-ternate/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-tuban/",
+      "score": 90
+    },
+    {
+      "url": "/pasang-acp-yogyakarta/",
+      "score": 90
+    },
+    {
+      "url": "/tentang/",
+      "score": 85
+    }
+  ]
+}
